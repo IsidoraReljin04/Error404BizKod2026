@@ -1,0 +1,26 @@
+# Tajne
+.env
+.env.local
+
+# Zavisnosti
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Build
+dist/
+build/
+*.pyc
+
+# Baza (lokalna)
+*.db
+*.sqlite
+
+# Lična podešavanja Claude Code-a
+.claude/settings.local.json
+
+# Sistem / editor
+.DS_Store
+Thumbs.db
+.idea/
